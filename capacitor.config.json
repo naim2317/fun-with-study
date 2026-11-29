@@ -1,0 +1,8 @@
+{
+  "appId": "com.funwithstudy.app",
+  "appName": "Fun With Study",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
