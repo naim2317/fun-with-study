@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172554"><meta name="description" content="Fun With Study — Study Together, Grow Together">
+  <title>Fun With Study</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Fun With Study home"><span class="logo">F</span><span>Fun With <b>Study</b></span></a>
+    <div class="top-actions"><button class="icon-btn" id="languageBtn" title="Change language">EN</button><button class="avatar" title="Profile">N</button></div>
+  </header>
+  <main id="view" class="view" aria-live="polite"></main>
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button data-page="home" class="nav-item active"><span>⌂</span><small>Home</small></button>
+    <button data-page="study" class="nav-item"><span>◷</span><small>Study</small></button>
+    <button data-page="groups" class="nav-item"><span>◎</span><small>Groups</small></button>
+    <button data-page="chat" class="nav-item"><span>☏</span><small>Chat</small></button>
+    <button data-page="profile" class="nav-item"><span>♙</span><small>Profile</small></button>
+  </nav>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
